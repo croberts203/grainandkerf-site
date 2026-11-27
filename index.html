@@ -126,6 +126,13 @@ footer nav{display:flex;gap:22px;flex-wrap:wrap}
  section{padding:64px 0}
 }
 @media (max-width:480px){.phones img:nth-child(1),.phones img:nth-child(3){display:none}.rooms{grid-template-columns:1fr}}
+.gk-signup{display:flex;flex-wrap:wrap;gap:10px;max-width:520px}.gk-signup input[type=email]{flex:1 1 220px;font:inherit;font-size:17px;padding:13px 14px;border-radius:10px;border:1px solid #cfc3b0;background:#fff;color:#1e1915;min-height:48px}
+.gk-signup button{font:600 17px Barlow,system-ui,sans-serif;padding:13px 22px;border-radius:10px;border:0;background:#2a1d15;color:#f4ead8;cursor:pointer;min-height:48px}.gk-signup button:disabled{opacity:.6}
+.gk-msg{flex-basis:100%;margin:2px 0 0;font-size:15px;min-height:1em}.gk-msg.ok{color:#2f6f3e}.gk-msg.bad{color:#b3261e}
+.gk-hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}.gk-vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.weekly{background:var(--cream,#f4ead8);border-radius:18px;padding:30px;display:grid;grid-template-columns:1fr 1.1fr;gap:28px;align-items:center}
+.weekly h2{font-size:clamp(28px,3.4vw,38px);margin:0 0 8px}.weekly p{margin:0;color:#4a3f35}
+@media(max-width:820px){.weekly{grid-template-columns:1fr;padding:24px}}
 </style>
 </head>
 <body>
@@ -137,6 +144,7 @@ footer nav{display:flex;gap:22px;flex-wrap:wrap}
       <li><a href="/plans/">Plans</a></li>
       <li><a href="/board-designer/">Board designer</a></li>
       <li><a href="#get">Get the app</a></li>
+      <li><a href="#weekly">Weekly email</a></li>
       <li><a href="https://www.youtube.com/@grainandkerf">YouTube</a></li>
     </ul>
     <a class="btn btn-main" href="https://app.grainandkerf.com/" style="padding:10px 18px;font-size:16px">Open the app</a>
@@ -259,6 +267,12 @@ footer nav{display:flex;gap:22px;flex-wrap:wrap}
   </div>
 </section>
 
+<section style="padding-bottom:0">
+  <div class="wrap">
+    <div class="weekly" id="weekly"><div><h2>Get one project a week</h2><p>A plan, a jig or a shop tip in your inbox every week, with the cut list and steps. Free, no spam, unsubscribe in one click.</p></div><form class="gk-signup" data-source="website" novalidate><label class="gk-vh" for="gkem-website">Email address</label><input id="gkem-website" type="email" required autocomplete="email" placeholder="you@example.com"><input class="gk-hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit">Sign me up</button><p class="gk-msg" role="status" aria-live="polite"></p></form></div>
+  </div>
+</section>
+
 <section>
   <div class="wrap">
     <div class="yt">
@@ -280,5 +294,6 @@ footer nav{display:flex;gap:22px;flex-wrap:wrap}
     </nav>
   </div>
 </footer>
+<script src="/js/signup.js" defer></script>
 </body>
 </html>
