@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grain &amp; Kerf · Woodworking plans you can actually build</title>
+<meta name="description" content="175 free woodworking plans with 3D views, cut lists, shopping lists, CNC and laser files, wood ID and tool safety guides. From Grain &amp; Kerf.">
+<meta name="theme-color" content="#2a1d15">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://grainandkerf.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Grain &amp; Kerf · Woodworking Plans">
+<meta property="og:description" content="175 woodworking plans in 3D with cut lists, CNC &amp; laser files, wood ID and safety guides.">
+<meta property="og:image" content="https://grainandkerf.com/img/og.jpg">
+<meta property="og:url" content="https://grainandkerf.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--walnut:#2a1d15;--walnut2:#3b2a1f;--cream:#f4ead8;--paper:#fbf7f0;--ink:#1e1915;--mute:#6b6157;--line:#e3dcd2;--tan:#ecd6ad;--cut:#e0301e;--max:1120px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Barlow,system-ui,sans-serif;font-size:18px;line-height:1.55;color:var(--ink);background:var(--paper)}
+h1,h2,h3{font-family:"Barlow Semi Condensed",Barlow,sans-serif;line-height:1.05;margin:0 0 .4em;letter-spacing:-.01em}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;gap:.5em;padding:14px 24px;border-radius:10px;font-weight:600;text-decoration:none;font-size:17px;border:2px solid transparent;transition:transform .12s,background .12s}
+.btn:hover{transform:translateY(-1px)}
+.btn-main{background:var(--tan);color:var(--walnut)}
+.btn-main:hover{background:#f5e3c0}
+.btn-ghost{border-color:rgba(244,234,216,.45);color:var(--cream)}
+.btn-ghost:hover{background:rgba(244,234,216,.08)}
+.btn-dark{background:var(--walnut);color:var(--cream)}
+/* header */
+.top{background:var(--walnut);color:var(--cream)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:"Barlow Semi Condensed",Barlow,system-ui,sans-serif;font-weight:700;font-size:22px;letter-spacing:.02em}
+.brand img{width:44px;height:44px}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-weight:500;font-size:16px}
+.nav ul a{text-decoration:none;opacity:.85}
+.nav ul a:hover{opacity:1}
+/* hero */
+.hero{background:var(--walnut);color:var(--cream);padding:48px 0 0;overflow:hidden;border-bottom:4px solid var(--cut)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:end}
+.hero-copy{padding-bottom:72px}
+.eyebrow{font-family:"Barlow Semi Condensed",Barlow,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.14em;font-size:14px;color:var(--tan);font-weight:700}
+.hero h1{font-size:clamp(44px,6vw,72px);margin-top:12px}
+.hero p.lede{font-size:21px;color:#d9ccb8;max-width:34em;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero small{display:block;margin-top:16px;color:#a89c8d;font-size:15px}
+.phones{position:relative;height:520px}
+.phones img{position:absolute;width:250px;border-radius:28px 28px 0 0;border:8px solid #120c08;border-bottom:0;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.phones img:nth-child(1){left:0;bottom:-40px;transform:rotate(-5deg)}
+.phones img:nth-child(2){left:190px;bottom:0;z-index:2}
+.phones img:nth-child(3){left:380px;bottom:-40px;transform:rotate(5deg)}
+/* stats */
+.stats{background:var(--cream);border-bottom:1px solid var(--line)}
+.stats ul{display:grid;grid-template-columns:repeat(4,1fr);list-style:none;margin:0 auto;padding:28px 24px;max-width:var(--max);gap:16px;text-align:center}
+.stats b{display:block;font-family:"Barlow Semi Condensed",Barlow,system-ui,sans-serif;font-size:40px;line-height:1;color:var(--walnut)}
+.stats span{color:var(--mute);font-size:16px}
+/* sections */
+section{padding:88px 0}
+.head{max-width:640px;margin-bottom:44px}
+.head h2{font-size:clamp(34px,4vw,48px)}
+.head p{color:var(--mute);font-size:19px;margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px}
+.card .ic{width:44px;height:44px;border-radius:10px;background:var(--cream);display:grid;place-items:center;margin-bottom:16px}
+.card .ic svg{width:24px;height:24px;stroke:var(--walnut);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:24px}
+.card p{margin:0;color:var(--mute);font-size:16.5px}
+/* showcase */
+.show{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.row{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;align-items:center}
+.row+.row{margin-top:88px}
+.row.flip{grid-template-columns:1.25fr 1fr}
+.row.flip .txt{order:2}
+.row h3{font-size:36px}
+.row p{color:var(--mute)}
+.row ul{padding-left:1.1em;margin:0;color:var(--ink)}
+.row li{margin:.35em 0}
+.shot{border-radius:14px;border:1px solid var(--line);box-shadow:0 20px 50px rgba(42,29,21,.14);overflow:hidden}
+.shot.phone{max-width:300px;justify-self:center;border-radius:28px;border:8px solid var(--walnut)}
+.warn{border-left:4px solid var(--cut);background:#fdf1ef;padding:12px 16px;border-radius:0 8px 8px 0;margin-top:16px;font-size:16px;color:var(--ink)}
+/* rooms */
+.rooms{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.room{display:flex;justify-content:space-between;align-items:baseline;padding:20px 22px;border-radius:12px;background:var(--cream);text-decoration:none;font-family:"Barlow Semi Condensed",Barlow,system-ui,sans-serif;font-weight:700;font-size:22px;transition:background .12s}
+.room:hover{background:var(--tan)}
+.room span{font-family:Barlow;font-weight:500;color:var(--mute);font-size:16px}
+.note{color:var(--mute);font-size:15px;margin-top:14px}
+/* get */
+.get{background:var(--walnut);color:var(--cream)}
+.get .head p{color:#c9bba5}
+.stores{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.store{border:1px solid rgba(244,234,216,.18);border-radius:16px;padding:28px;background:var(--walnut2)}
+.store h3{font-size:26px}
+.store p{color:#c9bba5;font-size:16.5px;margin:0 0 20px}
+.tag{display:inline-block;font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;padding:4px 10px;border-radius:99px;background:rgba(236,214,173,.15);color:var(--tan);margin-bottom:14px}
+.tag.live{background:#2f6f3e;color:#e6f5e9}
+/* yt */
+.yt{display:grid;grid-template-columns:auto 1fr auto;gap:32px;align-items:center;background:var(--cream);border-radius:20px;padding:36px}
+.yt img{width:110px;height:110px;border-radius:50%}
+.yt h2{font-size:34px}
+.yt p{margin:0;color:var(--mute)}
+footer{background:#160f0b;color:#a89c8d;padding:44px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
+footer a{color:#d9ccb8;text-decoration:none}
+footer nav{display:flex;gap:22px;flex-wrap:wrap}
+@media (max-width:900px){
+ .nav ul{display:none}
+ .hero .wrap,.row{grid-template-columns:1fr}
+ .row.flip{grid-template-columns:1fr}
+ .row.flip .txt{order:0}
+ .hero-copy{padding-bottom:24px}
+ .phones{height:380px;max-width:440px;margin:0 auto;width:100%}
+ .phones img{width:190px}
+ .phones img:nth-child(2){left:calc(50% - 95px)}
+ .phones img:nth-child(3){left:auto;right:0}
+ .grid,.stores{grid-template-columns:1fr}
+ .rooms{grid-template-columns:repeat(2,1fr)}
+ .stats ul{grid-template-columns:repeat(2,1fr)}
+ .yt{grid-template-columns:1fr;text-align:center;justify-items:center}
+ section{padding:64px 0}
+}
+@media (max-width:480px){.phones img:nth-child(1),.phones img:nth-child(3){display:none}.rooms{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="#"><img src="img/seal.svg" alt="">Grain &amp; Kerf</a>
+    <ul>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#plans">Plans</a></li>
+      <li><a href="#get">Get the app</a></li>
+      <li><a href="https://www.youtube.com/@grainandkerf">YouTube</a></li>
+    </ul>
+    <a class="btn btn-main" href="https://app.grainandkerf.com/" style="padding:10px 18px;font-size:16px">Open the app</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <div class="eyebrow">Woodworking Plans by Grain &amp; Kerf</div>
+      <h1>Plans you can actually build.</h1>
+      <p class="lede">175 woodworking plans with a 3D view, a cut list and a shopping list for every one. Plus CNC and laser files, wood ID, shop inventory and tool safety guides. Free, with no ads.</p>
+      <div class="cta">
+        <a class="btn btn-main" href="https://app.grainandkerf.com/">Open the app &rarr;</a>
+        <a class="btn btn-ghost" href="#get">Install on phone or PC</a>
+      </div>
+      <small>Works in any browser. Nothing to sign up for.</small>
+    </div>
+    <div class="phones" aria-hidden="true">
+      <img src="img/phone-plan.jpg" alt="" loading="eager">
+      <img src="img/phone-home.jpg" alt="" loading="eager">
+      <img src="img/phone-gifts.jpg" alt="" loading="eager">
+    </div>
+  </div>
+</div>
+
+<div class="stats">
+  <ul>
+    <li><b>175</b><span>plans with cut lists</span></li>
+    <li><b>7</b><span>rooms and categories</span></li>
+    <li><b>17</b><span>power tool safety guides</span></li>
+    <li><b>23</b><span>wood species</span></li>
+  </ul>
+</div>
+
+<section id="features">
+  <div class="wrap">
+    <div class="head">
+      <h2>Everything between the idea and the finished piece.</h2>
+      <p>Pick a plan, see how it goes together, buy the right wood and build it one step at a time.</p>
+    </div>
+    <div class="grid">
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg></div><h3>Every plan in 3D</h3><p>Turn it, pull it apart with the Explode slider and see exactly where every part goes.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg></div><h3>Cut &amp; shopping lists</h3><p>Sheets, board feet and 2×4s, with an estimated wood cost and a printable PDF.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><h3>Ask Knotty</h3><p>Describe what you want to build in your own words and Knotty, the built-in helper, finds the right plan.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1"/><path d="M7 20h10M12 16v4M8 8l3 3-3 3"/></svg></div><h3>CNC &amp; laser files</h3><p>Nest sheet parts for VCarve, design engravings for LightBurn, and get feeds, speeds and laser settings.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 7h16v13H4zM9 7V4h6v3M4 12h16"/></svg></div><h3>Shop inventory</h3><p>Scan a receipt or PDF to add stock, and the app takes materials out when you finish a build.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9"/><path d="M12 7a5 5 0 1 0 5 5"/><circle cx="12" cy="12" r="1"/></svg></div><h3>Wood ID</h3><p>Identify a board from a photo, or narrow it down by colour, pores, weight and smell.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="show">
+  <div class="wrap">
+    <div class="row">
+      <div class="txt">
+        <div class="eyebrow" style="color:var(--mute)">Plans</div>
+        <h3>From a cutting board to a torsion box table</h3>
+        <p>Every plan lists the finished size, skill level, build time, tools, hardware and steps.</p>
+        <ul>
+          <li>Build mode: one step at a time in big type you can read from across the shop</li>
+          <li>Build your own cabinet or table to your exact measurements</li>
+          <li>Favourites and progress tracking</li>
+        </ul>
+      </div>
+      <img class="shot" src="img/desktop-plan.jpg" alt="A plan page showing a router table in 3D with its shopping list" loading="lazy" width="1280" height="720">
+    </div>
+    <div class="row flip">
+      <div class="txt">
+        <div class="eyebrow" style="color:var(--mute)">CNC &amp; laser</div>
+        <h3>Cut it on the CNC without cutting the table</h3>
+        <p>Download nested sheet layouts and engraving projects that open in the software you already use.</p>
+        <div class="warn"><b>Table-safe depth check.</b> The app warns you when a cut goes through the material, so you put a backer board under it and the bit never reaches your bench or machine table.</div>
+      </div>
+      <img class="shot" src="img/desktop-cut.jpg" alt="The CNC page nesting plywood parts on a sheet" loading="lazy" width="1280" height="720">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="eyebrow" style="color:var(--mute)">Safety</div>
+        <h3>Know the tool before you switch it on</h3>
+        <p>Guides for 17 power tools: the main risk, what to wear, what to check first and what never to do. Every plan has a "Before you start" check for the tools it uses.</p>
+      </div>
+      <img class="shot phone" src="img/phone-safety.jpg" alt="The table saw safety guide on a phone" loading="lazy" width="540" height="960">
+    </div>
+  </div>
+</section>
+
+<section id="plans">
+  <div class="wrap">
+    <div class="head">
+      <h2>175 plans and counting</h2>
+      <p>New plans are added all the time. Tap a section to open it in the app.</p>
+    </div>
+    <div class="rooms">
+      <a class="room" href="https://app.grainandkerf.com/#room-gifts">Gifts &amp; decor<span>69</span></a>
+      <a class="room" href="https://app.grainandkerf.com/#room-kitchen">Kitchen<span>35</span></a>
+      <a class="room" href="https://app.grainandkerf.com/#room-living">Living room<span>35</span></a>
+      <a class="room" href="https://app.grainandkerf.com/#room-bedroom">Bedroom<span>23</span></a>
+      <a class="room" href="https://app.grainandkerf.com/#room-outdoor">Outdoor<span>31</span></a>
+      <a class="room" href="https://app.grainandkerf.com/#room-shop">Shop<span>29</span></a>
+      <a class="room" href="https://app.grainandkerf.com/#room-jigs">Jigs<span>34</span></a>
+    </div>
+    <p class="note">Some plans appear in more than one section.</p>
+  </div>
+</section>
+
+<section id="get" class="get">
+  <div class="wrap">
+    <div class="head">
+      <h2>Get the app</h2>
+      <p>The same app everywhere. Your plans, favourites and inventory stay on your device.</p>
+    </div>
+    <div class="stores">
+      <div class="store"><span class="tag live">Available now</span><h3>Web</h3><p>Open it in any browser on a phone, tablet or computer. Use "Add to Home Screen" or "Install" to keep it like an app, even offline.</p><a class="btn btn-main" href="https://app.grainandkerf.com/">Open the app</a></div>
+      <div class="store"><span class="tag">Coming soon</span><h3>Google Play</h3><p>The Android app is on its way to Google Play. Until then, install the web app from Chrome's menu.</p></div>
+      <div class="store"><span class="tag">Coming soon</span><h3>Microsoft Store</h3><p>The Windows app is on its way to the Microsoft Store. Until then, install it from Edge or Chrome.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="yt">
+      <img src="img/seal.svg" alt="Grain &amp; Kerf seal">
+      <div><h2>Watch on YouTube</h2><p>Build-alongs, app how-tos, shop projects and power tool safety, on the Grain &amp; Kerf channel.</p></div>
+      <a class="btn btn-dark" href="https://www.youtube.com/@grainandkerf">Visit the channel</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>&copy; 2026 Grain &amp; Kerf</div>
+    <nav>
+      <a href="https://app.grainandkerf.com/">Open the app</a>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="mailto:support@grainandkerf.com">support@grainandkerf.com</a>
+      <a href="https://www.youtube.com/@grainandkerf">YouTube</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

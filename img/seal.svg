@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<circle cx="200" cy="200" r="196" fill="#f4ead8"/>
+<circle cx="200" cy="200" r="180" fill="none" stroke="#2a1d15" stroke-width="7"/>
+<circle cx="200" cy="200" r="122" fill="none" stroke="#2a1d15" stroke-width="2.5"/>
+<path id="top" d="M70 200a130 130 0 0 1 260 0" fill="none"/>
+<path id="bot" d="M58 200a142 142 0 0 0 284 0" fill="none"/>
+<text fill="#2a1d15" font-family="Inter, Helvetica, Arial, sans-serif" font-weight="800" font-size="40" letter-spacing="7"><textPath href="#top" startOffset="50%" text-anchor="middle">GRAIN &amp; KERF</textPath></text>
+<text fill="#6b4a2b" font-family="Inter, Helvetica, Arial, sans-serif" font-weight="600" font-size="21" letter-spacing="6"><textPath href="#bot" startOffset="50%" text-anchor="middle">WOODWORKING · EST. 2026</textPath></text>
+<circle cx="66" cy="200" r="5" fill="#e0301e"/><circle cx="334" cy="200" r="5" fill="#e0301e"/>
+<g transform="translate(200 200) rotate(-38)">
+  <rect x="-92" y="-9" width="62" height="18" rx="7" fill="#2a1d15"/>
+  <rect x="-30" y="-6" width="10" height="12" fill="#6b4a2b"/>
+  <path d="M-20 -7h96l14 7-14 7h-96z" fill="#2a1d15" opacity=".88"/>
+</g>
+<g transform="translate(200 200) rotate(38)">
+  <rect x="-96" y="-12" width="30" height="24" rx="9" fill="#2a1d15"/>
+  <path d="M-66 -13h150v20l-6 6h-144z" fill="#2a1d15" opacity=".88"/>
+  <path d="M-62 7h146" stroke="#f4ead8" stroke-width="2" stroke-dasharray="4 4"/>
+</g>
+<path d="M150 252h100" stroke="#e0301e" stroke-width="5" stroke-linecap="round"/>
+</svg>
