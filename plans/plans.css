@@ -5,7 +5,7 @@ a{color:inherit}img{display:block;max-width:100%;height:auto}
 .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 .top{background:var(--walnut);color:var(--cream);border-bottom:4px solid var(--cut)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Barlow Semi Condensed",Barlow,sans-serif;font-weight:700;font-size:21px}@media(max-width:560px){.bw{display:none}}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Barlow Semi Condensed",Barlow,sans-serif;font-weight:700;font-size:21px}.brand{white-space:nowrap}header nav a{white-space:nowrap}.bn{display:flex;flex-direction:column;line-height:1.05}.bn small{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;opacity:.75;font-weight:600;margin-top:2px}.subnav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.subnav a{font-size:14px;padding:6px 12px;border:1px solid var(--line);border-radius:99px;text-decoration:none}.subh{font-size:22px;margin:26px 0 12px}.finrec{margin:34px 0;padding-top:8px}.finrec h3{font-size:19px;margin:14px 0 8px}
 .brand img{width:40px;height:40px}
 .nav nav{display:flex;gap:22px;align-items:center;font-size:16px;font-weight:500}.nav nav a{text-decoration:none;opacity:.88}
 .btn{display:inline-flex;align-items:center;gap:.45em;padding:12px 20px;border-radius:10px;font-weight:600;text-decoration:none;font-size:16px}
