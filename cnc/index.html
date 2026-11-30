@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CNC recipes and machine links | Grain &amp; Kerf Woodworking</title><meta name="description" content="Starting feeds, speeds, passes and tabs for your CNC, router and bit, plus a link that sets up the Grain &amp; Kerf app for your own or your club&#x27;s machine."><link rel="canonical" href="https://grainandkerf.com/cnc/">
+<meta name="theme-color" content="#2a1d15"><link rel="icon" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Grain &amp; Kerf Woodworking"><meta property="og:title" content="CNC recipes and machine links | Grain &amp; Kerf Woodworking">
+<meta property="og:description" content="Starting feeds, speeds, passes and tabs for your CNC, router and bit, plus a link that sets up the Grain &amp; Kerf app for your own or your club&#x27;s machine."><meta property="og:url" content="https://grainandkerf.com/cnc/"><meta property="og:image" content="https://grainandkerf.com/img/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/plans/plans.css"><style>.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}.scard{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none}.scard img{aspect-ratio:1200/630;object-fit:cover;width:100%}.scard div{padding:12px 14px}.scard b{display:block;font-family:"Barlow Semi Condensed",Barlow,sans-serif;font-size:19px}.scard span{font-size:14px;color:var(--mute)}.box4{display:grid;grid-template-columns:1fr 1fr;gap:18px}.box4>div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px}.box4 h3{font-size:21px}.never{border-left:4px solid var(--cut)!important;background:#fdf1ef!important}.post p{font-size:18px}.when{font-size:14px;color:var(--mute);text-transform:uppercase;letter-spacing:.06em}@media(max-width:700px){.box4{grid-template-columns:1fr}}</style><style>.cncf{display:grid;gap:14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}.cncf .r{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.cncf .r>*{min-width:0}.cncf label{display:grid;gap:4px;font-size:14px;font-weight:600;color:var(--mute)}.cncf select,.cncf input,.cncf textarea{width:100%;min-width:0;box-sizing:border-box;font:inherit;font-size:16px;padding:10px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink,#1e1915)}
+.rcp{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}.rcp div{background:var(--cream,#f3ead9);border-radius:10px;padding:10px 12px}.rcp span{display:block;font-size:13px;color:var(--mute)}.rcp b{font-size:22px;font-family:"Barlow Semi Condensed",Barlow,sans-serif}.rcpl{margin:8px 0 0;padding-left:20px}.lnk{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.lnk input{flex:1 1 320px;font-size:14px}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:22px;align-items:start}</style></head><body>
+<header class="top"><div class="wrap nav"><a class="brand" href="/"><img src="/img/seal.svg" alt=""><span class="bn">Grain &amp; Kerf<small>Woodworking</small></span></a>
+<nav><a class="hide" href="/plans/">All plans</a><a class="hide" href="/board-designer/">Board designer</a><a class="hide" href="/tools/">Tools</a><a class="hide" href="/finishes/">Finishes</a><a class="hide" href="/safety/">Safety</a><a class="hide" href="/blog/">Weekly builds</a><a class="hide" href="https://www.youtube.com/@grainandkerf">YouTube</a><a class="btn btn-main" href="https://app.grainandkerf.com/" style="padding:8px 16px">Open the app</a></nav></div></header>
+<main class="wrap"><div class="crumbs"><a href="/">Home</a> › CNC recipes</div>
+<h1 style="font-size:clamp(34px,4.6vw,52px)">CNC recipes &amp; machine links</h1>
+<p class="lede">Pick your machine, router and bit from the lists to get starting feeds, speeds, passes and tabs for any wood. Then copy a link for your machine (or your club's): it opens the free <a href="https://app.grainandkerf.com/">Grain &amp; Kerf app</a> with the machine set up, so every plan's CNC files, nesting and VCarve, Carbide Create, Easel or Fusion steps are made for it.</p>
+<div class="two">
+<form class="cncf" id="mach" onsubmit="return false"><h2 style="font-size:26px;margin:0">1. Your machine</h2>
+<div class="r"><label>Name<input id="cnName" maxlength="60" value="My CNC"></label><label>Whose machine<select id="cnKind"><option value="mine">My own</option><option value="club">Club or makerspace</option></select></label></div>
+<div class="r"><label>Machine<select id="cnMachine"></select></label><label>Cut area X (in)<input id="cnX" inputmode="decimal"></label><label>Cut area Y (in)<input id="cnY" inputmode="decimal"></label></div>
+<div class="r"><label>Software<select id="cnSw"></select></label><label>Router or spindle<select id="cnSp"></select></label><label>Speed<select id="cnRpm"></select></label></div>
+<div class="r"><label>Max feed<select id="cnMax"></select></label><label>Usual bit<select id="cnBit"></select></label><label>Hold-down<select id="cnHold"></select></label></div>
+<label>Notes for the people using it (optional)<textarea id="cnNotes" rows="2" maxlength="400" placeholder="Booking rules, which bits live in the drawer, spoil board thickness…"></textarea></label>
+<div class="lnk"><input id="cnLink" readonly aria-label="Machine link"><button class="btn btn-dark" type="button" id="cnCopy">Copy link</button><a class="btn" id="cnOpen" href="https://app.grainandkerf.com/">Open in the app</a></div>
+<p style="font-size:14px;color:var(--mute);margin:0">Send the link to anyone who uses this machine. Nothing is uploaded: the settings live in the link itself.</p></form>
+<form class="cncf" onsubmit="return false"><h2 style="font-size:26px;margin:0">2. Recipe</h2>
+<div class="r"><label>Bit<select id="rBit"></select></label><label>Wood or sheet<select id="rMat"></select></label></div>
+<div class="r"><label>Job<select id="rOp"></select></label><label>Thickness<select id="rT"><option value="0.25">1/4"</option><option value="0.5">1/2"</option><option value="0.75" selected>3/4"</option><option value="1">1"</option><option value="1.5">1 1/2"</option></select></label></div>
+<div id="rOut" aria-live="polite"></div>
+<p style="font-size:14px;color:var(--mute);margin:0">Starting points, not gospel: listen to the cut, watch the chips, and adjust. Measure your stock and run an air pass first.</p></form>
+</div>
+<section><h2>Get files for a plan</h2><p>Every <a href="/plans/">plan</a> has a <b>Download CNC files</b> button with a DXF and SVG of each part. Open a plan in the app with your machine saved and the download also nests the sheet parts to fit your machine and lists the parts too big for it.</p></section>
+</main>
+<script src="/js/cnclaser-core.js"></script><script src="/js/cncprofiles.js"></script>
+<script>
+(() => {
+const $ = id => document.getElementById(id), C = GKCNC, esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const opt = (l, v) => l.map(x => `<option value="${esc(String(x.id))}"${String(x.id) === String(v) ? ' selected' : ''}>${esc(x.name)}</option>`).join('');
+const FEEDL = [60,80,100,120,150,175,200,250,300,400,500,600,800,1000].map(v => ({id: v, name: v + ' in/min'}));
+const near = (l, v) => l.reduce((a, b) => Math.abs(b.id - v) < Math.abs(a.id - v) ? b : a, l[0]).id;
+const rpmOpts = (id, val) => { const sp = C.spindle(id), vals = sp.dial ? sp.dial.map((v, i) => ({id: v, name: `Dial ${i + 1} (about ${v.toLocaleString()} RPM)`})) : [6000,7000,8000,10000,12000,14000,16000,18000,20000,22000,24000,27000,30000].filter(v => v >= sp.min && v <= sp.max).map(v => ({id: v, name: v.toLocaleString() + ' RPM'})); return opt(vals, near(vals, val)); };
+let pr = C.blank(); try { const s = localStorage.getItem('gk.cnc'); if (s) pr = Object.assign(pr, JSON.parse(s)); } catch (e) {}
+$('cnName').value = pr.name; $('cnKind').value = pr.kind; $('cnMachine').innerHTML = opt(C.MACHINES, pr.machine); $('cnX').value = pr.X; $('cnY').value = pr.Y;
+$('cnSw').innerHTML = opt(C.SOFTWARE, pr.software); $('cnSp').innerHTML = opt(C.SPINDLES, pr.spindle); $('cnRpm').innerHTML = rpmOpts(pr.spindle, pr.rpm); $('cnMax').innerHTML = opt(FEEDL, near(FEEDL, pr.maxFeed));
+$('cnBit').innerHTML = opt(C.BITS, pr.bit); $('cnHold').innerHTML = opt(C.HOLD, pr.hold); $('cnNotes').value = pr.notes || '';
+$('rBit').innerHTML = opt(C.BITS, pr.bit); $('rMat').innerHTML = opt(C.MATERIALS, 'maple'); $('rOp').innerHTML = opt(C.OPS, 'profile');
+const num = v => parseFloat(String(v).replace(',', '.'));
+const read = () => Object.assign(pr, { name: $('cnName').value.trim() || 'My CNC', kind: $('cnKind').value, machine: $('cnMachine').value, X: num($('cnX').value) || 24, Y: num($('cnY').value) || 24, software: $('cnSw').value, spindle: $('cnSp').value, rpm: +$('cnRpm').value, maxFeed: +$('cnMax').value, bit: $('cnBit').value, hold: $('cnHold').value, notes: $('cnNotes').value.trim() });
+const fr = v => { let w = Math.floor(v + 1e-9), n = Math.round((v - w) * 16); if (n === 16) { w++; n = 0; } if (!n) return w + '"'; let d = 16; while (n % 2 === 0) { n /= 2; d /= 2; } return (w ? w + ' ' : '') + n + '/' + d + '"'; };
+function draw() { read(); try { localStorage.setItem('gk.cnc', JSON.stringify(pr)); } catch (e) {}
+  const url = C.link(pr, 'https://app.grainandkerf.com/'); $('cnLink').value = url; $('cnOpen').href = url;
+  const r = C.recipe(pr, { bit: $('rBit').value, material: $('rMat').value, op: $('rOp').value, T: +$('rT').value });
+  const cells = [['Speed', r.dial ? 'Dial ' + r.dial : r.rpm.toLocaleString() + ' RPM', r.dial ? 'about ' + r.rpm.toLocaleString() + ' RPM' : ''], ['Feed', r.feed + ' in/min'], ['Plunge', r.plunge + ' in/min']];
+  if (r.passDepth) cells.push(['Pass depth', fr(r.passDepth)]); if (r.passes) cells.push(['Passes', String(r.passes), 'to ' + fr(r.cutDepth)]); if (r.tabH) cells.push(['Tabs', fr(r.tabH) + ' thick', fr(r.tabW) + ' long']); if (r.op === 'pocket') cells.push(['Stepover', r.stepover + '%']);
+  $('rOut').innerHTML = `<div class="rcp">${cells.map(([a, b, c]) => `<div><span>${esc(a)}</span><b>${esc(b)}</b>${c ? `<span>${esc(c)}</span>` : ''}</div>`).join('')}</div><ul class="rcpl">${r.lines.map(l => `<li>${esc(l)}</li>`).join('')}</ul>`; }
+$('cnMachine').onchange = () => { const m = C.machine($('cnMachine').value); $('cnX').value = m.X; $('cnY').value = m.Y; if (/^shopbot|^avid|^club/.test(m.id)) { $('cnSp').value = 'hsd'; $('cnRpm').innerHTML = rpmOpts('hsd', 16000); $('cnMax').value = near(FEEDL, 300); } draw(); };
+$('cnSp').onchange = () => { $('cnRpm').innerHTML = rpmOpts($('cnSp').value, +$('cnRpm').value || 18000); draw(); };
+$('cnBit').onchange = () => { $('rBit').value = $('cnBit').value; draw(); };
+document.querySelectorAll('.cncf select, .cncf input:not([readonly]), .cncf textarea').forEach(el => { if (!el.onchange) el.addEventListener('change', draw); el.addEventListener('input', () => { if (el.tagName !== 'SELECT') draw(); }); });
+$('cnCopy').onclick = async () => { draw(); try { await navigator.clipboard.writeText($('cnLink').value); $('cnCopy').textContent = 'Copied'; setTimeout(() => $('cnCopy').textContent = 'Copy link', 1500); } catch (e) { $('cnLink').select(); } };
+draw();
+})();
+</script><footer><div class="wrap"><div>&copy; 2026 Grain &amp; Kerf Woodworking</div><nav><a href="/">Home</a><a href="/plans/">All plans</a><a href="/board-designer/">Board designer</a><a href="/tools/">Blade &amp; grit guide</a><a href="/safety/">Safety guides</a><a href="/blog/">Weekly builds</a><a href="/app-how-to/">App how-to videos</a><a href="/cnc/">CNC recipes</a><a href="https://app.grainandkerf.com/">Open the app</a><a href="/privacy.html">Privacy policy</a><a href="mailto:newsletter@grainandkerf.com">newsletter@grainandkerf.com</a><a href="mailto:safety@grainandkerf.com">Safety: safety@grainandkerf.com</a></nav></div></footer>
+<script src="/js/signup.js" defer></script>
+</body></html>
