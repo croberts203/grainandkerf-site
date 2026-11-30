@@ -58,17 +58,18 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
 endobj
 9 0 obj
-<< /Length 810 >>
+<< /Length 897 >>
 stream
 BT /F1 8 Tf 0.42 0.38 0.34 rg 40 20 Td (Grain & Kerf · Drawer front spacer set · grainandkerf.com) Tj ET
 BT /F2 9.5 Tf 0.12 0.09 0.07 rg 40 742.5 Td (Board 1: 12 × 12 in craft sheet · 33% used) Tj ET
 q 0.6 w 0.95 0.93 0.89 rg 0.55 0.48 0.4 RG 40 204.17 532 532 re B Q
 q 0.5 w 0.92 0.83 0.65 rg 0.36 0.29 0.23 RG 40 558.84 266 177.33 re B Q
 BT /F2 8 Tf 0.12 0.09 0.07 rg 42 644.63 Td (B 6" × 4") Tj ET
-q 0.5 w 0.92 0.83 0.65 rg 0.36 0.29 0.23 RG 311.54 558.84 266 177.33 re B Q
-BT /F2 8 Tf 0.12 0.09 0.07 rg 313.54 644.63 Td (B 6" × 4") Tj ET
-BT /F1 8.5 Tf 0.42 0.38 0.34 rg 40 181.67 Td (Check every size against your own boards before cutting: real stock varies. Cut the longest and widest parts first, and mark each piece with) Tj ET
-BT /F1 8.5 Tf 0.42 0.38 0.34 rg 40 170.2 Td (its letter as you go.) Tj ET
+q 0.5 w 0.92 0.83 0.65 rg 0.36 0.29 0.23 RG 311.54 558.84 260.46 177.33 re B Q
+BT /F2 8 Tf 0.12 0.09 0.07 rg 313.54 644.63 Td (B 5 7/8" × 4") Tj ET
+BT /F1 8 Tf 0.42 0.38 0.34 rg 40 192.17 Td (B: 5 7/8" after the saw kerf) Tj ET
+BT /F1 8.5 Tf 0.42 0.38 0.34 rg 40 170.88 Td (Check every size against your own boards before cutting: real stock varies. Cut the longest and widest parts first, and mark each piece with) Tj ET
+BT /F1 8.5 Tf 0.42 0.38 0.34 rg 40 159.4 Td (its letter as you go.) Tj ET
 endstream
 endobj
 10 0 obj
@@ -123,8 +124,8 @@ q 0.6 w 0.2 0.2 0.2 RG 558 478.8 m 558 457.2 l S Q
 q 0.6 w 0.2 0.2 0.2 RG 547.2 252 m 568.8 252 l S Q
 q 0.6 w 0.2 0.2 0.2 RG 558 262.8 m 558 241.2 l S Q
 q 1.4 w 0.12 0.09 0.07 RG 72 720 m 576 720 l S Q
-q 1.4 w 0.12 0.09 0.07 RG 72 612 m 576 612 l S Q
-q 1.4 w 0.12 0.09 0.07 RG 72 720 m 72 612 l S Q
+q 1.4 w 0.12 0.09 0.07 RG 576 612 m 72 612 l S Q
+q 1.4 w 0.12 0.09 0.07 RG 72 612 m 72 720 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 72 666 m 93.6 666 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 102.24 666 m 123.84 666 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 132.48 666 m 154.08 666 l S Q
@@ -223,7 +224,7 @@ q 0.6 w 0.2 0.2 0.2 RG 43.2 252 m 64.8 252 l S Q
 q 0.6 w 0.2 0.2 0.2 RG 54 262.8 m 54 241.2 l S Q
 q 1.4 w 0.12 0.09 0.07 RG 36 720 m 432 720 l S Q
 q 1.4 w 0.12 0.09 0.07 RG 432 720 m 432 612 l S Q
-q 1.4 w 0.12 0.09 0.07 RG 36 612 m 432 612 l S Q
+q 1.4 w 0.12 0.09 0.07 RG 432 612 m 36 612 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 36 666 m 43.2 666 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 51.84 666 m 73.44 666 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 82.08 666 m 103.68 666 l S Q
@@ -267,8 +268,8 @@ endobj
 stream
 q 1.4 w 0.12 0.09 0.07 RG 72 720 m 504 720 l S Q
 q 1.4 w 0.12 0.09 0.07 RG 504 720 m 504 432 l S Q
-q 1.4 w 0.12 0.09 0.07 RG 72 432 m 504 432 l S Q
-q 1.4 w 0.12 0.09 0.07 RG 72 720 m 72 432 l S Q
+q 1.4 w 0.12 0.09 0.07 RG 504 432 m 72 432 l S Q
+q 1.4 w 0.12 0.09 0.07 RG 72 432 m 72 720 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 72 576 m 93.6 576 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 102.24 576 m 123.84 576 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 132.48 576 m 154.08 576 l S Q
@@ -335,18 +336,18 @@ xref
 0000001869 00000 n 
 0000002848 00000 n 
 0000002984 00000 n 
-0000003844 00000 n 
-0000003981 00000 n 
-0000006358 00000 n 
-0000006496 00000 n 
-0000009434 00000 n 
-0000009572 00000 n 
-0000013756 00000 n 
-0000013894 00000 n 
-0000016735 00000 n 
-0000016873 00000 n 
+0000003931 00000 n 
+0000004068 00000 n 
+0000006445 00000 n 
+0000006583 00000 n 
+0000009521 00000 n 
+0000009659 00000 n 
+0000013843 00000 n 
+0000013981 00000 n 
+0000016822 00000 n 
+0000016960 00000 n 
 trailer
 << /Size 20 /Root 1 0 R /Info 19 0 R >>
 startxref
-16987
+17074
 %%EOF

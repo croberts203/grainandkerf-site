@@ -19,12 +19,12 @@ BT /F1 8 Tf 0.42 0.38 0.34 rg 40 20 Td (Grain & Kerf · Cedar lantern · grainandk
 q 0.88 0.19 0.12 rg 0 786 612 6 re f Q
 BT /F2 11 Tf 0.88 0.19 0.12 rg 40 741 Td (Cutting plan) Tj ET
 BT /F2 22 Tf 0.12 0.09 0.07 rg 40 715.15 Td (Cedar lantern) Tj ET
-BT /F1 9.5 Tf 0.42 0.38 0.34 rg 40 695.95 Td (Optimized layout: 53% of the wood you buy ends up in the project. Every layout is table-saw friendly: rip the strip, crosscut it,) Tj ET
+BT /F1 9.5 Tf 0.42 0.38 0.34 rg 40 695.95 Td (Optimized layout: 62% of the wood you buy ends up in the project. Every layout is table-saw friendly: rip the strip, crosscut it,) Tj ET
 BT /F1 9.5 Tf 0.42 0.38 0.34 rg 40 683.13 Td (then rip any stacked pieces. 1/8" saw kerf and 1/2" end trim allowed.) Tj ET
 BT /F2 13 Tf 0.12 0.09 0.07 rg 40 658.8 Td (What to buy) Tj ET
 q 0.5 w 0.82 0.78 0.72 RG 40 652.25 m 572 652.25 l S Q
 BT /F1 10 Tf 0.12 0.09 0.07 rg 44 636.25 Td (• 3/4" cedar: 1 × 1x8 × 2 ft \(0.9 bd ft\) · 67% used) Tj ET
-BT /F1 10 Tf 0.12 0.09 0.07 rg 44 622.75 Td (• 1" \(5/4\) cedar: 1 × 1" × 3 1/2" × 3 ft \(0.9 bd ft\) · 33% used) Tj ET
+BT /F1 10 Tf 0.12 0.09 0.07 rg 44 622.75 Td (• 1" \(5/4\) cedar: 1 × 1" × 3 1/2" × 2 ft \(0.6 bd ft\) · 50% used) Tj ET
 BT /F2 13 Tf 0.12 0.09 0.07 rg 40 598.25 Td (Parts key) Tj ET
 q 0.5 w 0.82 0.78 0.72 RG 40 591.7 m 572 591.7 l S Q
 BT /F1 9 Tf 0.12 0.09 0.07 rg 40 575.7 Td (A Base ×1 6" × 6" × 3/4") Tj ET
@@ -57,18 +57,18 @@ q 0.5 w 0.73 0.49 0.34 rg 0.36 0.29 0.23 RG 425.15 463.22 88.67 22.17 re B Q
 BT /F2 8 Tf 0.12 0.09 0.07 rg 427.15 471.42 Td (C 4" × 1") Tj ET
 BT /F2 13 Tf 0.12 0.09 0.07 rg 40 318.62 Td (1" \(5/4\) cedar) Tj ET
 q 0.5 w 0.82 0.78 0.72 RG 40 312.07 m 572 312.07 l S Q
-BT /F2 9.5 Tf 0.12 0.09 0.07 rg 40 296.57 Td (Board 1: 1" × 3 1/2" × 3 ft · 33% used) Tj ET
-q 0.6 w 0.95 0.93 0.89 rg 0.55 0.48 0.4 RG 40 238.52 532 51.72 re B Q
-q 0.5 w 0.73 0.49 0.34 rg 0.36 0.29 0.23 RG 40 275.46 155.17 14.78 re B Q
-BT /F2 8 Tf 0.12 0.09 0.07 rg 42 279.97 Td (B 10 1/2" × 1") Tj ET
-q 0.5 w 0.73 0.49 0.34 rg 0.36 0.29 0.23 RG 197.01 275.46 155.17 14.78 re B Q
-BT /F2 8 Tf 0.12 0.09 0.07 rg 199.01 279.97 Td (B 10 1/2" × 1") Tj ET
-q 0.5 w 0.73 0.49 0.34 rg 0.36 0.29 0.23 RG 354.03 275.46 155.17 14.78 re B Q
-BT /F2 8 Tf 0.12 0.09 0.07 rg 356.03 279.97 Td (B 10 1/2" × 1") Tj ET
-q 0.5 w 0.73 0.49 0.34 rg 0.36 0.29 0.23 RG 40 258.84 155.17 14.78 re B Q
-BT /F2 8 Tf 0.12 0.09 0.07 rg 42 263.35 Td (B 10 1/2" × 1") Tj ET
-BT /F1 8.5 Tf 0.42 0.38 0.34 rg 40 216.02 Td (Check every size against your own boards before cutting: real stock varies. Cut the longest and widest parts first, and mark each piece with) Tj ET
-BT /F1 8.5 Tf 0.42 0.38 0.34 rg 40 204.54 Td (its letter as you go.) Tj ET
+BT /F2 9.5 Tf 0.12 0.09 0.07 rg 40 296.57 Td (Board 1: 1" × 3 1/2" × 2 ft · 50% used) Tj ET
+q 0.6 w 0.95 0.93 0.89 rg 0.55 0.48 0.4 RG 40 212.66 532 77.58 re B Q
+q 0.5 w 0.73 0.49 0.34 rg 0.36 0.29 0.23 RG 40 268.08 232.75 22.17 re B Q
+BT /F2 8 Tf 0.12 0.09 0.07 rg 42 276.28 Td (B 10 1/2" × 1") Tj ET
+q 0.5 w 0.73 0.49 0.34 rg 0.36 0.29 0.23 RG 275.52 268.08 232.75 22.17 re B Q
+BT /F2 8 Tf 0.12 0.09 0.07 rg 277.52 276.28 Td (B 10 1/2" × 1") Tj ET
+q 0.5 w 0.73 0.49 0.34 rg 0.36 0.29 0.23 RG 40 243.14 232.75 22.17 re B Q
+BT /F2 8 Tf 0.12 0.09 0.07 rg 42 251.34 Td (B 10 1/2" × 1") Tj ET
+q 0.5 w 0.73 0.49 0.34 rg 0.36 0.29 0.23 RG 275.52 243.14 232.75 22.17 re B Q
+BT /F2 8 Tf 0.12 0.09 0.07 rg 277.52 251.34 Td (B 10 1/2" × 1") Tj ET
+BT /F1 8.5 Tf 0.42 0.38 0.34 rg 40 190.16 Td (Check every size against your own boards before cutting: real stock varies. Cut the longest and widest parts first, and mark each piece with) Tj ET
+BT /F1 8.5 Tf 0.42 0.38 0.34 rg 40 178.68 Td (its letter as you go.) Tj ET
 endstream
 endobj
 6 0 obj
@@ -115,12 +115,12 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
 endobj
 9 0 obj
-<< /Length 3367 >>
+<< /Length 3369 >>
 stream
 q 1.4 w 0.12 0.09 0.07 RG 72 720 m 504 720 l S Q
 q 1.4 w 0.12 0.09 0.07 RG 504 720 m 504 288 l S Q
-q 1.4 w 0.12 0.09 0.07 RG 72 288 m 504 288 l S Q
-q 1.4 w 0.12 0.09 0.07 RG 72 720 m 72 288 l S Q
+q 1.4 w 0.12 0.09 0.07 RG 504 288 m 72 288 l S Q
+q 1.4 w 0.12 0.09 0.07 RG 72 288 m 72 720 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 72 504 m 93.6 504 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 102.24 504 m 123.84 504 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 132.48 504 m 154.08 504 l S Q
@@ -153,10 +153,10 @@ q 0.4 w 0.55 0.55 0.55 RG 288 326.88 m 288 305.28 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 288 296.64 m 288 288 l S Q
 q 0.9 w 0.88 0.19 0.12 RG 158.4 460.8 m 417.6 460.8 l S Q
 q 0.9 w 0.88 0.19 0.12 RG 399.6 471.6 m 417.6 460.8 l S Q
-q 0.9 w 0.88 0.19 0.12 RG 399.6 460.8 m 417.6 450 l S Q
+q 0.9 w 0.88 0.19 0.12 RG 399.6 450 m 417.6 460.8 l S Q
 q 0.9 w 0.88 0.19 0.12 RG 176.4 471.6 m 158.4 460.8 l S Q
-q 0.9 w 0.88 0.19 0.12 RG 176.4 460.8 m 158.4 450 l S Q
-BT /F2 7 Tf 0.88 0.19 0.12 rg 291 463.8 Td (GRAIN) Tj ET
+q 0.9 w 0.88 0.19 0.12 RG 176.4 450 m 158.4 460.8 l S Q
+BT /F2 7 Tf 0.88 0.19 0.12 rg 291.6 464.4 Td (GRAIN) Tj ET
 BT /F2 11 Tf 0.12 0.09 0.07 rg 93.6 683.8 Td (Base) Tj ET
 BT /F1 8.58 Tf 0.12 0.09 0.07 rg 93.6 669.5 Td (6" × 6" × 3/4"  ·  make 1) Tj ET
 BT /F1 7.92 Tf 0.42 0.38 0.34 rg 93.6 657.4 Td (cedar  ·  Cedar lantern) Tj ET
@@ -184,7 +184,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
 endobj
 11 0 obj
-<< /Length 3015 >>
+<< /Length 3019 >>
 stream
 q 0.93 0.93 0.93 rg 540 36 36 720 re f Q
 q 0.6 w 0.2 0.2 0.2 RG 547.2 684 m 568.8 684 l S Q
@@ -194,8 +194,8 @@ q 0.6 w 0.2 0.2 0.2 RG 558 478.8 m 558 457.2 l S Q
 q 0.6 w 0.2 0.2 0.2 RG 547.2 252 m 568.8 252 l S Q
 q 0.6 w 0.2 0.2 0.2 RG 558 262.8 m 558 241.2 l S Q
 q 1.4 w 0.12 0.09 0.07 RG 72 720 m 576 720 l S Q
-q 1.4 w 0.12 0.09 0.07 RG 72 648 m 576 648 l S Q
-q 1.4 w 0.12 0.09 0.07 RG 72 720 m 72 648 l S Q
+q 1.4 w 0.12 0.09 0.07 RG 576 648 m 72 648 l S Q
+q 1.4 w 0.12 0.09 0.07 RG 72 648 m 72 720 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 72 684 m 93.6 684 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 102.24 684 m 123.84 684 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 132.48 684 m 154.08 684 l S Q
@@ -218,8 +218,8 @@ q 0.4 w 0.55 0.55 0.55 RG 450 689.76 m 450 668.16 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 450 659.52 m 450 648 l S Q
 q 0.9 w 0.88 0.19 0.12 RG 223.2 666 m 576 666 l S Q
 q 0.9 w 0.88 0.19 0.12 RG 241.2 676.8 m 223.2 666 l S Q
-q 0.9 w 0.88 0.19 0.12 RG 241.2 666 m 223.2 655.2 l S Q
-BT /F2 7 Tf 0.88 0.19 0.12 rg 453 669 Td (GRAIN) Tj ET
+q 0.9 w 0.88 0.19 0.12 RG 241.2 655.2 m 223.2 666 l S Q
+BT /F2 7 Tf 0.88 0.19 0.12 rg 453.6 669.6 Td (GRAIN) Tj ET
 BT /F2 7.92 Tf 0.12 0.09 0.07 rg 93.6 703.44 Td (Post) Tj ET
 BT /F1 6.18 Tf 0.12 0.09 0.07 rg 93.6 693.14 Td (10 1/2" × 1" × 1"  ·  make 4) Tj ET
 BT /F1 5.7 Tf 0.42 0.38 0.34 rg 93.6 684.43 Td (cedar  ·  Cedar lantern) Tj ET
@@ -297,7 +297,7 @@ q 0.6 w 0.2 0.2 0.2 RG 43.2 252 m 64.8 252 l S Q
 q 0.6 w 0.2 0.2 0.2 RG 54 262.8 m 54 241.2 l S Q
 q 1.4 w 0.12 0.09 0.07 RG 36 720 m 324 720 l S Q
 q 1.4 w 0.12 0.09 0.07 RG 324 720 m 324 648 l S Q
-q 1.4 w 0.12 0.09 0.07 RG 36 648 m 324 648 l S Q
+q 1.4 w 0.12 0.09 0.07 RG 324 648 m 36 648 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 36 684 m 43.2 684 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 51.84 684 m 73.44 684 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 82.08 684 m 103.68 684 l S Q
@@ -310,7 +310,7 @@ q 0.4 w 0.55 0.55 0.55 RG 263.52 684 m 285.12 684 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 293.76 684 m 315.36 684 l S Q
 q 0.9 w 0.88 0.19 0.12 RG 36 666 m 172.8 666 l S Q
 q 0.9 w 0.88 0.19 0.12 RG 154.8 676.8 m 172.8 666 l S Q
-q 0.9 w 0.88 0.19 0.12 RG 154.8 666 m 172.8 655.2 l S Q
+q 0.9 w 0.88 0.19 0.12 RG 154.8 655.2 m 172.8 666 l S Q
 BT /F1 7 Tf 0.42 0.38 0.34 rg 54 694.8 Td (Post) Tj ET
 q 0.4 w 0.85 0.85 0.85 RG 36 36 540 720 re S Q
 BT /F2 8 Tf 0.12 0.09 0.07 rg 36 20 Td (FULL SIZE · print at 100% · Post  ·  sheet A2 \(2 of 2\)) Tj ET
@@ -336,12 +336,12 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
 endobj
 15 0 obj
-<< /Length 2419 >>
+<< /Length 2423 >>
 stream
 q 1.4 w 0.12 0.09 0.07 RG 72 720 m 360 720 l S Q
 q 1.4 w 0.12 0.09 0.07 RG 360 720 m 360 648 l S Q
-q 1.4 w 0.12 0.09 0.07 RG 72 648 m 360 648 l S Q
-q 1.4 w 0.12 0.09 0.07 RG 72 720 m 72 648 l S Q
+q 1.4 w 0.12 0.09 0.07 RG 360 648 m 72 648 l S Q
+q 1.4 w 0.12 0.09 0.07 RG 72 648 m 72 720 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 72 684 m 93.6 684 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 102.24 684 m 123.84 684 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 132.48 684 m 154.08 684 l S Q
@@ -357,10 +357,10 @@ q 0.4 w 0.55 0.55 0.55 RG 216 689.76 m 216 668.16 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 216 659.52 m 216 648 l S Q
 q 0.9 w 0.88 0.19 0.12 RG 129.6 666 m 302.4 666 l S Q
 q 0.9 w 0.88 0.19 0.12 RG 284.4 676.8 m 302.4 666 l S Q
-q 0.9 w 0.88 0.19 0.12 RG 284.4 666 m 302.4 655.2 l S Q
+q 0.9 w 0.88 0.19 0.12 RG 284.4 655.2 m 302.4 666 l S Q
 q 0.9 w 0.88 0.19 0.12 RG 147.6 676.8 m 129.6 666 l S Q
-q 0.9 w 0.88 0.19 0.12 RG 147.6 666 m 129.6 655.2 l S Q
-BT /F2 7 Tf 0.88 0.19 0.12 rg 219 669 Td (GRAIN) Tj ET
+q 0.9 w 0.88 0.19 0.12 RG 147.6 655.2 m 129.6 666 l S Q
+BT /F2 7 Tf 0.88 0.19 0.12 rg 219.6 669.6 Td (GRAIN) Tj ET
 BT /F2 7.92 Tf 0.12 0.09 0.07 rg 86.4 703.44 Td (Rail) Tj ET
 BT /F1 6.18 Tf 0.12 0.09 0.07 rg 86.4 693.14 Td (4" × 1" × 3/4"  ·  make 8) Tj ET
 BT /F1 5.7 Tf 0.42 0.38 0.34 rg 86.4 684.43 Td (cedar  ·  Cedar lantern) Tj ET
@@ -388,7 +388,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
 endobj
 17 0 obj
-<< /Length 3956 >>
+<< /Length 3958 >>
 stream
 q 0.93 0.93 0.93 rg 540 36 36 720 re f Q
 q 0.6 w 0.2 0.2 0.2 RG 547.2 684 m 568.8 684 l S Q
@@ -399,8 +399,8 @@ q 0.6 w 0.2 0.2 0.2 RG 547.2 252 m 568.8 252 l S Q
 q 0.6 w 0.2 0.2 0.2 RG 558 262.8 m 558 241.2 l S Q
 q 1.4 w 0.12 0.09 0.07 RG 72 720 m 576 720 l S Q
 q 1.4 w 0.12 0.09 0.07 RG 576 720 m 576 216 l S Q
-q 1.4 w 0.12 0.09 0.07 RG 72 216 m 576 216 l S Q
-q 1.4 w 0.12 0.09 0.07 RG 72 720 m 72 216 l S Q
+q 1.4 w 0.12 0.09 0.07 RG 576 216 m 72 216 l S Q
+q 1.4 w 0.12 0.09 0.07 RG 72 216 m 72 720 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 72 468 m 93.6 468 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 102.24 468 m 123.84 468 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 132.48 468 m 154.08 468 l S Q
@@ -437,10 +437,10 @@ q 0.4 w 0.55 0.55 0.55 RG 324 266.4 m 324 244.8 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 324 236.16 m 324 216 l S Q
 q 0.9 w 0.88 0.19 0.12 RG 172.8 424.8 m 475.2 424.8 l S Q
 q 0.9 w 0.88 0.19 0.12 RG 457.2 435.6 m 475.2 424.8 l S Q
-q 0.9 w 0.88 0.19 0.12 RG 457.2 424.8 m 475.2 414 l S Q
+q 0.9 w 0.88 0.19 0.12 RG 457.2 414 m 475.2 424.8 l S Q
 q 0.9 w 0.88 0.19 0.12 RG 190.8 435.6 m 172.8 424.8 l S Q
-q 0.9 w 0.88 0.19 0.12 RG 190.8 424.8 m 172.8 414 l S Q
-BT /F2 7 Tf 0.88 0.19 0.12 rg 327 427.8 Td (GRAIN) Tj ET
+q 0.9 w 0.88 0.19 0.12 RG 190.8 414 m 172.8 424.8 l S Q
+BT /F2 7 Tf 0.88 0.19 0.12 rg 327.6 428.4 Td (GRAIN) Tj ET
 BT /F2 11 Tf 0.12 0.09 0.07 rg 93.6 683.8 Td (Top) Tj ET
 BT /F1 8.58 Tf 0.12 0.09 0.07 rg 93.6 669.5 Td (7" × 7" × 3/4"  ·  make 1) Tj ET
 BT /F1 7.92 Tf 0.42 0.38 0.34 rg 93.6 657.4 Td (cedar  ·  Cedar lantern) Tj ET
@@ -518,7 +518,7 @@ q 0.6 w 0.2 0.2 0.2 RG 43.2 252 m 64.8 252 l S Q
 q 0.6 w 0.2 0.2 0.2 RG 54 262.8 m 54 241.2 l S Q
 q 1.4 w 0.12 0.09 0.07 RG 36 720 m 72 720 l S Q
 q 1.4 w 0.12 0.09 0.07 RG 72 720 m 72 216 l S Q
-q 1.4 w 0.12 0.09 0.07 RG 36 216 m 72 216 l S Q
+q 1.4 w 0.12 0.09 0.07 RG 72 216 m 36 216 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 36 468 m 43.2 468 l S Q
 q 0.4 w 0.55 0.55 0.55 RG 51.84 468 m 72 468 l S Q
 q 0.4 w 0.85 0.85 0.85 RG 36 36 540 720 re S Q
@@ -559,20 +559,20 @@ xref
 0000004699 00000 n 
 0000007220 00000 n 
 0000007356 00000 n 
-0000010774 00000 n 
-0000010911 00000 n 
-0000013978 00000 n 
-0000014116 00000 n 
-0000018232 00000 n 
-0000018370 00000 n 
-0000020841 00000 n 
-0000020979 00000 n 
-0000024987 00000 n 
-0000025125 00000 n 
-0000028570 00000 n 
-0000028708 00000 n 
+0000010776 00000 n 
+0000010913 00000 n 
+0000013984 00000 n 
+0000014122 00000 n 
+0000018238 00000 n 
+0000018376 00000 n 
+0000020851 00000 n 
+0000020989 00000 n 
+0000024999 00000 n 
+0000025137 00000 n 
+0000028582 00000 n 
+0000028720 00000 n 
 trailer
 << /Size 22 /Root 1 0 R /Info 21 0 R >>
 startxref
-28812
+28824
 %%EOF
