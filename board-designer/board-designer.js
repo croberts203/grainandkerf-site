@@ -136,6 +136,19 @@
     return out;
   }
 
+  /* ---------- share links: the whole design in the URL ---------- */
+  function encode(s) {
+    const R = s.mode === 'edge' ? 1 : s.rows, o = { m: s.mode === 'edge' ? 1 : 0, c: s.cols, r: s.rows, w: s.w, h: s.h, t: s.t, L: s.L, T: s.T, k: s.kerf, p: s.pal, g: s.grid.slice(0, R).map(r => r.slice(0, s.cols).join('')).join('.'), n: s.preset };
+    return btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  }
+  function decode(code) {
+    try { const o = JSON.parse(decodeURIComponent(escape(atob(code.replace(/-/g, '+').replace(/_/g, '/'))))); const pal = (o.p || []).filter(id => WN[id]).slice(0, 4); if (pal.length < 2) return null;
+      const num = (v, a, b, d) => (isFinite(+v) ? Math.min(b, Math.max(a, +v)) : d), cols = Math.round(num(o.c, 2, 30, 8)), rows = Math.round(num(o.r, 2, 40, 10));
+      const grid = String(o.g || '').split('.').slice(0, 40).map(r => r.slice(0, cols).split('').map(ch => Math.min(pal.length - 1, +ch || 0)));
+      return { mode: o.m ? 'edge' : 'end', cols, rows, w: num(o.w, 0.25, 4, 1.5), h: num(o.h, 0.5, 3, 1.5), t: num(o.t, 1, 3, 1.75), L: num(o.L, 6, 48, 18), T: num(o.T, 0.5, 2.5, 1.25), kerf: num(o.k, 0.0625, 0.25, 0.125), pal, cur: 0, preset: typeof o.n === 'string' ? o.n : 'custom', grid };
+    } catch (e) { return null; }
+  }
+
   /* ---------- UI ---------- */
   const CSS = `
 .bd{--bdi:var(--ink,#1e1915);--bdm:var(--mute,#6b6157);--bdl:var(--line,#e3dcd2);--bdp:var(--panel,#f7f3ed);color:var(--bdi);font-size:16px}
@@ -189,7 +202,9 @@
   function mount(el, opt) {
     opt = opt || {};
     if (!document.getElementById('bd-css')) { const st = document.createElement('style'); st.id = 'bd-css'; st.textContent = CSS; document.head.appendChild(st); }
-    let s = Object.assign({}, DEF, (opt.load && opt.load()) || {});
+    let s = Object.assign({}, DEF, (opt.load && opt.load()) || {}), shared = false;
+    const hm = /[#&]board=([A-Za-z0-9_-]+)/.exec(location.hash);
+    if (hm) { const d = decode(hm[1]); if (d) { s = Object.assign({}, DEF, d); shared = true; } try { history.replaceState(null, '', location.pathname + location.search + (opt.hashAfter || '')); } catch (e) {} }
     s.pal = (s.pal || DEF.pal).filter(id => WN[id]).slice(0, 4); if (s.pal.length < 2) s.pal = DEF.pal.slice();
     const clampN = (v, a, b, d) => { v = +v; return isFinite(v) ? Math.min(b, Math.max(a, v)) : d; };
     function sizeGrid() { const R = s.mode === 'edge' ? 1 : s.rows, g = s.grid || [];
@@ -222,7 +237,7 @@
       </div>
       <div class="bd-out bd-print">
         <div class="bd-res"></div>
-        <div class="acts"><button type="button" class="sm pri" data-act="print">Print the plan</button><button type="button" class="sm" data-act="copy">Copy cut list &amp; steps</button></div>
+        <div class="acts"><button type="button" class="sm pri" data-act="print">Print the plan</button><button type="button" class="sm" data-act="copy">Copy cut list &amp; steps</button><button type="button" class="sm" data-act="share">🔗 Share this design</button><button type="button" class="sm" data-act="png">Save as a picture</button></div><div class="bd-share" hidden></div>
       </div></div>`;
     const $ = q => el.querySelector(q), $$ = q => [...el.querySelectorAll(q)];
     const cv = $('.bd-cv'), ctx = cv.getContext('2d');
@@ -352,6 +367,11 @@
       if (a === 'mirrory') { for (let r = 0; r < Math.floor(s.rows / 2); r++) s.grid[s.rows - 1 - r] = s.grid[r].slice(); s.preset = 'custom'; return render(true); }
       if (a === 'swap') { s.grid = s.grid.map(r => r.map(v => (v === 0 ? 1 : v === 1 ? 0 : v))); s.preset = 'custom'; return render(true); }
       if (a === 'print') { document.body.classList.add('bd-printing'); const off = () => { document.body.classList.remove('bd-printing'); removeEventListener('afterprint', off); }; addEventListener('afterprint', off); setTimeout(() => { try { window.print(); } catch (x) {} setTimeout(off, 1500); }, 50); return; }
+      if (a === 'share') { const u = (opt.shareBase || 'https://grainandkerf.com/board-designer/') + '#board=' + encode(s), box = $('.bd-share');
+        box.hidden = false; box.innerHTML = `<p class="note" style="margin:10px 0 4px">Anyone with this link sees your exact pattern, woods and sizes, with the cut list and steps:</p><input readonly value="${esc(u)}" style="width:100%;font:inherit;font-size:14px;padding:8px 10px;border:1px solid var(--bdl);border-radius:8px" onfocus="this.select()">`;
+        try { if (navigator.share && matchMedia('(pointer:coarse)').matches) { navigator.share({ title: 'My cutting board design', url: u }).catch(() => {}); } else navigator.clipboard.writeText(u).then(() => { b.textContent = 'Link copied'; setTimeout(() => { b.textContent = '🔗 Share this design'; }, 1800); }, () => {}); } catch (x) {}
+        return; }
+      if (a === 'png') { try { cv.toBlob(bl => { const u = URL.createObjectURL(bl), l = document.createElement('a'); l.href = u; l.download = `cutting-board-${s.mode}-grain.png`; document.body.appendChild(l); l.click(); l.remove(); setTimeout(() => URL.revokeObjectURL(u), 2000); }, 'image/png'); } catch (x) {} return; }
       if (a === 'copy') { const { P, S, cut } = results(), W = id => WN[id] || id;
         const txt = [`Cutting board design (${s.mode === 'end' ? 'end grain' : 'edge grain'}): ${frac(P.fin.W)} × ${frac(P.fin.L)} × ${frac(P.fin.T)}`, '', 'CUT LIST', ...cut.map(c => `${c.qty} × ${W(c.sp)}  ${frac(c.w)} W × ${frac(c.t)} T × ${frac(c.L)} L${c.panels ? '  (panel ' + c.panels.join(', ') + ')' : ''}`), '', 'STEPS', ...S.map((x, i) => `${i + 1}. ${x[0]}: ${x[1].replace(/<[^>]+>/g, '')}`)].join('\n');
         const done = () => { b.textContent = 'Copied'; setTimeout(() => { b.textContent = 'Copy cut list & steps'; }, 1500); };
@@ -379,9 +399,11 @@
     const stop = () => { if (painting) { painting = false; save(); } };
     cv.addEventListener('pointerup', stop); cv.addEventListener('pointercancel', stop);
     let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (el.offsetParent) draw(); }, 120); });
+    if (shared) s.tip = false;
     render(true);
+    if (shared) { const h = $('.bd-hint'); if (h) h.insertAdjacentHTML('afterbegin', '<span class="tipbox" style="display:block;margin:0 0 6px"><b>Shared design.</b> Someone sent you this pattern. Change anything you like: it saves as your own copy.</span>'); }
     return { redraw: () => draw() };
   }
 
-  root.GKBoard = { mount, planEnd, planEdge, WOODS };
+  root.GKBoard = { mount, planEnd, planEdge, WOODS, encode, decode };
 })(typeof globalThis !== 'undefined' ? globalThis : this);
