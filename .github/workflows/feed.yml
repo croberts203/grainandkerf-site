@@ -1,0 +1,16 @@
+name: Blog feed
+on:
+  schedule: [{ cron: "31 14 * * *" }]   # daily, just after the 14:00 UTC posts go live
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/build_feed.py
+      - run: |
+          git config user.name "grainandkerf-bot"
+          git config user.email "newsletter@grainandkerf.com"
+          git add blog/feed.xml
+          git diff --cached --quiet || (git commit -m "Blog feed: new posts" && git push)
