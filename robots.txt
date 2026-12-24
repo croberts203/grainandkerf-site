@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /starter-pack/Grain-and-Kerf-Shop-Starter-Pack.pdf
 Sitemap: https://grainandkerf.com/sitemap.xml
