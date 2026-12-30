@@ -1,0 +1,1549 @@
+{
+"source": "USDA Forest Service, Wood Handbook FPL-GTR-190 (2010), Tables 5-3b and 5-5b. g: specific gravity at 12% moisture, gg: green; h: side hardness, lbf, at 12% (mc if 15), hg: green; k: h US hardwood, s US softwood, i imported",
+"woods": [
+{
+"n": "Red alder",
+"k": "h",
+"gg": 0.37,
+"g": 0.41,
+"hg": 440,
+"h": 590
+},
+{
+"n": "Black ash",
+"k": "h",
+"gg": 0.45,
+"g": 0.49,
+"hg": 520,
+"h": 850
+},
+{
+"n": "Blue ash",
+"k": "h",
+"gg": 0.53,
+"g": 0.58,
+"hg": null,
+"h": null
+},
+{
+"n": "Green ash",
+"k": "h",
+"gg": 0.53,
+"g": 0.56,
+"hg": 870,
+"h": 1200
+},
+{
+"n": "Oregon ash",
+"k": "h",
+"gg": 0.5,
+"g": 0.55,
+"hg": 790,
+"h": 1160
+},
+{
+"n": "White ash",
+"k": "h",
+"gg": 0.55,
+"g": 0.6,
+"hg": 960,
+"h": 1320
+},
+{
+"n": "Bigtooth aspen",
+"k": "h",
+"gg": 0.36,
+"g": 0.39,
+"hg": null,
+"h": null
+},
+{
+"n": "Quaking aspen",
+"k": "h",
+"gg": 0.35,
+"g": 0.38,
+"hg": 300,
+"h": 350
+},
+{
+"n": "American basswood",
+"k": "h",
+"gg": 0.32,
+"g": 0.37,
+"hg": 250,
+"h": 410
+},
+{
+"n": "American beech",
+"k": "h",
+"gg": 0.56,
+"g": 0.64,
+"hg": 850,
+"h": 1300
+},
+{
+"n": "Paper birch",
+"k": "h",
+"gg": 0.48,
+"g": 0.55,
+"hg": 560,
+"h": 910
+},
+{
+"n": "Sweet birch",
+"k": "h",
+"gg": 0.6,
+"g": 0.65,
+"hg": 970,
+"h": 1470
+},
+{
+"n": "Yellow birch",
+"k": "h",
+"gg": 0.55,
+"g": 0.62,
+"hg": 780,
+"h": 1260
+},
+{
+"n": "Butternut",
+"k": "h",
+"gg": 0.36,
+"g": 0.38,
+"hg": 390,
+"h": 490
+},
+{
+"n": "Black cherry",
+"k": "h",
+"gg": 0.47,
+"g": 0.5,
+"hg": 660,
+"h": 950
+},
+{
+"n": "American chestnut",
+"k": "h",
+"gg": 0.4,
+"g": 0.43,
+"hg": 420,
+"h": 540
+},
+{
+"n": "Balsam poplar",
+"k": "h",
+"gg": 0.31,
+"g": 0.34,
+"hg": null,
+"h": null
+},
+{
+"n": "Black cottonwood",
+"k": "h",
+"gg": 0.31,
+"g": 0.35,
+"hg": 250,
+"h": 350
+},
+{
+"n": "Eastern cottonwood",
+"k": "h",
+"gg": 0.37,
+"g": 0.4,
+"hg": 340,
+"h": 430
+},
+{
+"n": "American elm",
+"k": "h",
+"gg": 0.46,
+"g": 0.5,
+"hg": 620,
+"h": 830
+},
+{
+"n": "Rock elm",
+"k": "h",
+"gg": 0.57,
+"g": 0.63,
+"hg": 940,
+"h": 1320
+},
+{
+"n": "Slippery elm",
+"k": "h",
+"gg": 0.48,
+"g": 0.53,
+"hg": 660,
+"h": 860
+},
+{
+"n": "Hackberry",
+"k": "h",
+"gg": 0.49,
+"g": 0.53,
+"hg": 700,
+"h": 880
+},
+{
+"n": "Bitternut hickory",
+"k": "h",
+"gg": 0.6,
+"g": 0.66,
+"hg": null,
+"h": null
+},
+{
+"n": "Nutmeg hickory",
+"k": "h",
+"gg": 0.56,
+"g": 0.6,
+"hg": null,
+"h": null
+},
+{
+"n": "Pecan (pecan hickory)",
+"k": "h",
+"gg": 0.6,
+"g": 0.66,
+"hg": 1310,
+"h": 1820
+},
+{
+"n": "Water hickory",
+"k": "h",
+"gg": 0.61,
+"g": 0.62,
+"hg": null,
+"h": null
+},
+{
+"n": "Mockernut hickory",
+"k": "h",
+"gg": 0.64,
+"g": 0.72,
+"hg": 1440,
+"h": 1970
+},
+{
+"n": "Pignut hickory",
+"k": "h",
+"gg": 0.66,
+"g": 0.75,
+"hg": 1520,
+"h": 2140
+},
+{
+"n": "Shagbark hickory",
+"k": "h",
+"gg": 0.64,
+"g": 0.72,
+"hg": 1460,
+"h": 1880
+},
+{
+"n": "Shellbark hickory",
+"k": "h",
+"gg": 0.62,
+"g": 0.69,
+"hg": 1670,
+"h": 1810
+},
+{
+"n": "Honeylocust",
+"k": "h",
+"gg": 0.6,
+"g": null,
+"hg": 1390,
+"h": 1580
+},
+{
+"n": "Black locust",
+"k": "h",
+"gg": 0.66,
+"g": 0.69,
+"hg": 1570,
+"h": 1700
+},
+{
+"n": "Cucumbertree",
+"k": "h",
+"gg": 0.44,
+"g": 0.48,
+"hg": 520,
+"h": 700
+},
+{
+"n": "Southern magnolia",
+"k": "h",
+"gg": 0.46,
+"g": 0.5,
+"hg": 740,
+"h": 1020
+},
+{
+"n": "Bigleaf maple",
+"k": "h",
+"gg": 0.44,
+"g": 0.48,
+"hg": 620,
+"h": 850
+},
+{
+"n": "Black maple",
+"k": "h",
+"gg": 0.52,
+"g": 0.57,
+"hg": 840,
+"h": 1180
+},
+{
+"n": "Red maple (soft maple)",
+"k": "h",
+"gg": 0.49,
+"g": 0.54,
+"hg": 700,
+"h": 950
+},
+{
+"n": "Silver maple (soft maple)",
+"k": "h",
+"gg": 0.44,
+"g": 0.47,
+"hg": 590,
+"h": 700
+},
+{
+"n": "Hard maple (sugar maple)",
+"k": "h",
+"gg": 0.56,
+"g": 0.63,
+"hg": 970,
+"h": 1450
+},
+{
+"n": "Black oak",
+"k": "h",
+"gg": 0.56,
+"g": 0.61,
+"hg": 1060,
+"h": 1210
+},
+{
+"n": "Cherrybark oak",
+"k": "h",
+"gg": 0.61,
+"g": 0.68,
+"hg": 1240,
+"h": 1480
+},
+{
+"n": "Laurel oak",
+"k": "h",
+"gg": 0.56,
+"g": 0.63,
+"hg": 1000,
+"h": 1210
+},
+{
+"n": "Red oak (northern)",
+"k": "h",
+"gg": 0.56,
+"g": 0.63,
+"hg": 1000,
+"h": 1290
+},
+{
+"n": "Pin oak",
+"k": "h",
+"gg": 0.58,
+"g": 0.63,
+"hg": 1070,
+"h": 1510
+},
+{
+"n": "Scarlet oak",
+"k": "h",
+"gg": 0.6,
+"g": 0.67,
+"hg": 1200,
+"h": 1400
+},
+{
+"n": "Southern red oak",
+"k": "h",
+"gg": 0.52,
+"g": 0.59,
+"hg": 860,
+"h": 1060
+},
+{
+"n": "Water oak",
+"k": "h",
+"gg": 0.56,
+"g": 0.63,
+"hg": 1010,
+"h": 1190
+},
+{
+"n": "Willow oak",
+"k": "h",
+"gg": 0.56,
+"g": 0.69,
+"hg": 980,
+"h": 1460
+},
+{
+"n": "Bur oak",
+"k": "h",
+"gg": 0.58,
+"g": 0.64,
+"hg": 1110,
+"h": 1370
+},
+{
+"n": "Chestnut oak",
+"k": "h",
+"gg": 0.57,
+"g": 0.66,
+"hg": 890,
+"h": 1130
+},
+{
+"n": "Live oak",
+"k": "h",
+"gg": 0.8,
+"g": 0.88,
+"hg": null,
+"h": null
+},
+{
+"n": "Overcup oak",
+"k": "h",
+"gg": 0.57,
+"g": 0.63,
+"hg": 960,
+"h": 1190
+},
+{
+"n": "Post oak",
+"k": "h",
+"gg": 0.6,
+"g": 0.67,
+"hg": 1130,
+"h": 1360
+},
+{
+"n": "Swamp chestnut oak",
+"k": "h",
+"gg": 0.6,
+"g": 0.67,
+"hg": 1110,
+"h": 1240
+},
+{
+"n": "Swamp white oak",
+"k": "h",
+"gg": 0.64,
+"g": 0.72,
+"hg": 1160,
+"h": 1620
+},
+{
+"n": "White oak",
+"k": "h",
+"gg": 0.6,
+"g": 0.68,
+"hg": 1060,
+"h": 1360
+},
+{
+"n": "Sassafras",
+"k": "h",
+"gg": 0.42,
+"g": 0.46,
+"hg": null,
+"h": null
+},
+{
+"n": "Sweetgum",
+"k": "h",
+"gg": 0.46,
+"g": 0.52,
+"hg": 600,
+"h": 850
+},
+{
+"n": "American sycamore",
+"k": "h",
+"gg": 0.46,
+"g": 0.49,
+"hg": 610,
+"h": 770
+},
+{
+"n": "Tanoak",
+"k": "h",
+"gg": 0.58,
+"g": null,
+"hg": null,
+"h": null
+},
+{
+"n": "Black tupelo",
+"k": "h",
+"gg": 0.46,
+"g": 0.5,
+"hg": 640,
+"h": 810
+},
+{
+"n": "Water tupelo",
+"k": "h",
+"gg": 0.46,
+"g": 0.5,
+"hg": 710,
+"h": 880
+},
+{
+"n": "Black walnut",
+"k": "h",
+"gg": 0.51,
+"g": 0.55,
+"hg": 900,
+"h": 1010
+},
+{
+"n": "Black willow",
+"k": "h",
+"gg": 0.36,
+"g": 0.39,
+"hg": null,
+"h": null
+},
+{
+"n": "Yellow poplar (tulip poplar)",
+"k": "h",
+"gg": 0.4,
+"g": 0.42,
+"hg": 440,
+"h": 540
+},
+{
+"n": "Baldcypress",
+"k": "s",
+"gg": 0.42,
+"g": 0.46,
+"hg": 390,
+"h": 510
+},
+{
+"n": "Atlantic white cedar",
+"k": "s",
+"gg": 0.31,
+"g": 0.32,
+"hg": 290,
+"h": 350
+},
+{
+"n": "Eastern redcedar",
+"k": "s",
+"gg": 0.44,
+"g": 0.47,
+"hg": 650,
+"h": null
+},
+{
+"n": "Incense cedar",
+"k": "s",
+"gg": 0.35,
+"g": 0.37,
+"hg": 390,
+"h": 470
+},
+{
+"n": "Northern white cedar",
+"k": "s",
+"gg": 0.29,
+"g": 0.31,
+"hg": 230,
+"h": 320
+},
+{
+"n": "Port-Orford cedar",
+"k": "s",
+"gg": 0.39,
+"g": 0.43,
+"hg": 380,
+"h": 630
+},
+{
+"n": "Western redcedar",
+"k": "s",
+"gg": 0.31,
+"g": 0.32,
+"hg": 260,
+"h": 350
+},
+{
+"n": "Yellow cedar",
+"k": "s",
+"gg": 0.42,
+"g": 0.44,
+"hg": 440,
+"h": 580
+},
+{
+"n": "Douglas-fir, coast",
+"k": "s",
+"gg": 0.45,
+"g": 0.48,
+"hg": 500,
+"h": 710
+},
+{
+"n": "Douglas-fir, interior west",
+"k": "s",
+"gg": 0.46,
+"g": 0.5,
+"hg": 510,
+"h": 660
+},
+{
+"n": "Douglas-fir, interior north",
+"k": "s",
+"gg": 0.45,
+"g": 0.48,
+"hg": 420,
+"h": 600
+},
+{
+"n": "Douglas-fir, interior south",
+"k": "s",
+"gg": 0.43,
+"g": 0.46,
+"hg": 360,
+"h": 510
+},
+{
+"n": "Balsam fir",
+"k": "s",
+"gg": 0.33,
+"g": 0.35,
+"hg": 290,
+"h": 380
+},
+{
+"n": "California red fir",
+"k": "s",
+"gg": 0.36,
+"g": 0.38,
+"hg": 360,
+"h": 500
+},
+{
+"n": "Grand fir",
+"k": "s",
+"gg": 0.35,
+"g": 0.37,
+"hg": 360,
+"h": 490
+},
+{
+"n": "Noble fir",
+"k": "s",
+"gg": 0.37,
+"g": 0.39,
+"hg": 290,
+"h": 410
+},
+{
+"n": "Pacific silver fir",
+"k": "s",
+"gg": 0.4,
+"g": 0.43,
+"hg": 310,
+"h": 430
+},
+{
+"n": "Subalpine fir",
+"k": "s",
+"gg": 0.31,
+"g": 0.32,
+"hg": 260,
+"h": 350
+},
+{
+"n": "White fir",
+"k": "s",
+"gg": 0.37,
+"g": 0.39,
+"hg": 340,
+"h": 480
+},
+{
+"n": "Eastern hemlock",
+"k": "s",
+"gg": 0.38,
+"g": 0.4,
+"hg": 400,
+"h": 500
+},
+{
+"n": "Mountain hemlock",
+"k": "s",
+"gg": 0.42,
+"g": 0.45,
+"hg": 470,
+"h": 680
+},
+{
+"n": "Western hemlock",
+"k": "s",
+"gg": 0.42,
+"g": 0.45,
+"hg": 410,
+"h": 540
+},
+{
+"n": "Western larch",
+"k": "s",
+"gg": 0.48,
+"g": 0.52,
+"hg": 510,
+"h": 830
+},
+{
+"n": "Eastern white pine",
+"k": "s",
+"gg": 0.34,
+"g": 0.35,
+"hg": 290,
+"h": 380
+},
+{
+"n": "Jack pine",
+"k": "s",
+"gg": 0.4,
+"g": 0.43,
+"hg": 400,
+"h": 570
+},
+{
+"n": "Loblolly pine (southern yellow pine)",
+"k": "s",
+"gg": 0.47,
+"g": 0.51,
+"hg": 450,
+"h": 690
+},
+{
+"n": "Lodgepole pine",
+"k": "s",
+"gg": 0.38,
+"g": 0.41,
+"hg": 330,
+"h": 480
+},
+{
+"n": "Longleaf pine (southern yellow pine)",
+"k": "s",
+"gg": 0.54,
+"g": 0.59,
+"hg": 590,
+"h": 870
+},
+{
+"n": "Pitch pine",
+"k": "s",
+"gg": 0.47,
+"g": 0.52,
+"hg": null,
+"h": null
+},
+{
+"n": "Pond pine",
+"k": "s",
+"gg": 0.51,
+"g": 0.56,
+"hg": null,
+"h": null
+},
+{
+"n": "Ponderosa pine",
+"k": "s",
+"gg": 0.38,
+"g": 0.4,
+"hg": 320,
+"h": 460
+},
+{
+"n": "Red pine",
+"k": "s",
+"gg": 0.41,
+"g": 0.46,
+"hg": 340,
+"h": 560
+},
+{
+"n": "Sand pine",
+"k": "s",
+"gg": 0.46,
+"g": 0.48,
+"hg": null,
+"h": null
+},
+{
+"n": "Shortleaf pine (southern yellow pine)",
+"k": "s",
+"gg": 0.47,
+"g": 0.51,
+"hg": 440,
+"h": 690
+},
+{
+"n": "Slash pine (southern yellow pine)",
+"k": "s",
+"gg": 0.54,
+"g": 0.59,
+"hg": null,
+"h": null
+},
+{
+"n": "Spruce pine",
+"k": "s",
+"gg": 0.41,
+"g": 0.44,
+"hg": 450,
+"h": 660
+},
+{
+"n": "Sugar pine",
+"k": "s",
+"gg": 0.34,
+"g": 0.36,
+"hg": 270,
+"h": 380
+},
+{
+"n": "Virginia pine",
+"k": "s",
+"gg": 0.45,
+"g": 0.48,
+"hg": 540,
+"h": 740
+},
+{
+"n": "Western white pine",
+"k": "s",
+"gg": 0.35,
+"g": 0.38,
+"hg": 260,
+"h": 420
+},
+{
+"n": "Redwood, old-growth",
+"k": "s",
+"gg": 0.38,
+"g": 0.4,
+"hg": 410,
+"h": 480
+},
+{
+"n": "Redwood, young-growth",
+"k": "s",
+"gg": 0.34,
+"g": 0.35,
+"hg": 350,
+"h": 420
+},
+{
+"n": "Black spruce",
+"k": "s",
+"gg": 0.38,
+"g": 0.42,
+"hg": 340,
+"h": 530
+},
+{
+"n": "Engelmann spruce",
+"k": "s",
+"gg": 0.33,
+"g": 0.35,
+"hg": 260,
+"h": 390
+},
+{
+"n": "Red spruce",
+"k": "s",
+"gg": 0.37,
+"g": 0.4,
+"hg": 340,
+"h": 530
+},
+{
+"n": "Sitka spruce",
+"k": "s",
+"gg": 0.37,
+"g": 0.4,
+"hg": 350,
+"h": 510
+},
+{
+"n": "White spruce",
+"k": "s",
+"gg": 0.33,
+"g": 0.36,
+"hg": 270,
+"h": 410
+},
+{
+"n": "Tamarack",
+"k": "s",
+"gg": 0.49,
+"g": 0.53,
+"hg": 380,
+"h": 590
+},
+{
+"n": "Afrormosia",
+"k": "i",
+"l": "Pericopsis elata",
+"mc": 12,
+"hg": 1600,
+"h": 1560
+},
+{
+"n": "Albarco",
+"k": "i",
+"l": "Cariniana spp.",
+"mc": 12,
+"hg": null,
+"h": 1020
+},
+{
+"n": "Andiroba",
+"k": "i",
+"l": "Carapa guianensis",
+"mc": 12,
+"hg": 880,
+"h": 1130
+},
+{
+"n": "Angelin",
+"k": "i",
+"l": "Andira inermis",
+"mc": 12,
+"hg": null,
+"h": 1750
+},
+{
+"n": "Angelique",
+"k": "i",
+"l": "Dicorynia guianensis",
+"mc": 12,
+"hg": 1100,
+"h": 1290
+},
+{
+"n": "Avodire",
+"k": "i",
+"l": "Turraeanthus africanus",
+"mc": 12,
+"hg": null,
+"h": 1080
+},
+{
+"n": "Azobe",
+"k": "i",
+"l": "Lophira alata",
+"mc": 12,
+"hg": 2890,
+"h": 3350
+},
+{
+"n": "Balsa",
+"k": "i",
+"l": "Ochroma pyramidale",
+"mc": 12,
+"hg": null,
+"h": null
+},
+{
+"n": "Banak",
+"k": "i",
+"l": "Virola spp.",
+"mc": 12,
+"hg": 320,
+"h": 510
+},
+{
+"n": "Benge",
+"k": "i",
+"l": "Guibourtia arnoldiana",
+"mc": 12,
+"hg": null,
+"h": 1750
+},
+{
+"n": "Bubinga",
+"k": "i",
+"l": "Guibourtia spp.",
+"mc": 12,
+"hg": null,
+"h": 2690
+},
+{
+"n": "Bulletwood",
+"k": "i",
+"l": "Manilkara bidentata",
+"mc": 12,
+"hg": 2230,
+"h": 3190
+},
+{
+"n": "Cativo",
+"k": "i",
+"l": "Prioria copaifera",
+"mc": 12,
+"hg": 440,
+"h": 630
+},
+{
+"n": "Ceiba",
+"k": "i",
+"l": "Ceiba pentandra",
+"mc": 12,
+"hg": 220,
+"h": 240
+},
+{
+"n": "Courbaril (jatoba)",
+"k": "i",
+"l": "Hymenaea courbaril",
+"mc": 12,
+"hg": 1970,
+"h": 2350
+},
+{
+"n": "Cuangare",
+"k": "i",
+"l": "Dialyanthera spp.",
+"mc": 12,
+"hg": 230,
+"h": 380
+},
+{
+"n": "Mexican cypress",
+"k": "i",
+"l": "Cupressus lusitanica",
+"mc": 12,
+"hg": 340,
+"h": 460
+},
+{
+"n": "Degame",
+"k": "i",
+"l": "Calycophyllum candidissimum",
+"mc": 12,
+"hg": 1630,
+"h": 1940
+},
+{
+"n": "Determa",
+"k": "i",
+"l": "Ocotea rubra",
+"mc": 12,
+"hg": 520,
+"h": 660
+},
+{
+"n": "Ekop",
+"k": "i",
+"l": "Tetraberlinia tubmaniana",
+"mc": 12,
+"hg": null,
+"h": null
+},
+{
+"n": "Goncalo alves",
+"k": "i",
+"l": "Astronium graveolens",
+"mc": 12,
+"hg": 1910,
+"h": 2160
+},
+{
+"n": "Greenheart",
+"k": "i",
+"l": "Chlorocardium rodiei",
+"mc": 12,
+"hg": 1880,
+"h": 2350
+},
+{
+"n": "Hura",
+"k": "i",
+"l": "Hura crepitans",
+"mc": 12,
+"hg": 440,
+"h": 550
+},
+{
+"n": "Ilomba",
+"k": "i",
+"l": "Pycnanthus angolensis",
+"mc": 12,
+"hg": 470,
+"h": 610
+},
+{
+"n": "Ipe",
+"k": "i",
+"l": "Tabebuia spp., lapacho group",
+"mc": 12,
+"hg": 3060,
+"h": 3680
+},
+{
+"n": "Iroko",
+"k": "i",
+"l": "Chlorophora spp.",
+"mc": 12,
+"hg": 1080,
+"h": 1260
+},
+{
+"n": "Jarrah",
+"k": "i",
+"l": "Eucalyptus marginata",
+"mc": 12,
+"hg": 1290,
+"h": 1910
+},
+{
+"n": "Jelutong",
+"k": "i",
+"l": "Dyera costulata",
+"mc": 15,
+"hg": 330,
+"h": 390
+},
+{
+"n": "Kaneelhart",
+"k": "i",
+"l": "Licaria spp.",
+"mc": 12,
+"hg": 2210,
+"h": 2900
+},
+{
+"n": "Kapur",
+"k": "i",
+"l": "Dryobalanops spp.",
+"mc": 12,
+"hg": 980,
+"h": 1230
+},
+{
+"n": "Karri",
+"k": "i",
+"l": "Eucalyptus diversicolor",
+"mc": 12,
+"hg": 1360,
+"h": 2040
+},
+{
+"n": "Kempas",
+"k": "i",
+"l": "Koompassia malaccensis",
+"mc": 12,
+"hg": 1480,
+"h": 1710
+},
+{
+"n": "Keruing",
+"k": "i",
+"l": "Dipterocarpus spp.",
+"mc": 12,
+"hg": 1060,
+"h": 1270
+},
+{
+"n": "Lignum vitae",
+"k": "i",
+"l": "Guaiacum spp.",
+"mc": 12,
+"hg": null,
+"h": 4500
+},
+{
+"n": "Limba",
+"k": "i",
+"l": "Terminalia superba",
+"mc": 12,
+"hg": 400,
+"h": 490
+},
+{
+"n": "Macawood",
+"k": "i",
+"l": "Platymiscium spp.",
+"mc": 12,
+"hg": 3320,
+"h": 3150
+},
+{
+"n": "African mahogany",
+"k": "i",
+"l": "Khaya spp.",
+"mc": 12,
+"hg": 640,
+"h": 830
+},
+{
+"n": "Mahogany (true, Honduras)",
+"k": "i",
+"l": "Swietenia macrophylla",
+"mc": 12,
+"hg": 740,
+"h": 800
+},
+{
+"n": "Manbarklak",
+"k": "i",
+"l": "Eschweilera spp.",
+"mc": 12,
+"hg": 2280,
+"h": 3480
+},
+{
+"n": "Manni",
+"k": "i",
+"l": "Symphonia globulifera",
+"mc": 12,
+"hg": 940,
+"h": 1120
+},
+{
+"n": "Marishballi",
+"k": "i",
+"l": "Licania spp.",
+"mc": 12,
+"hg": 2250,
+"h": 3570
+},
+{
+"n": "Merbau",
+"k": "i",
+"l": "Intsia spp.",
+"mc": 15,
+"hg": 1380,
+"h": 1500
+},
+{
+"n": "Mersawa",
+"k": "i",
+"l": "Anisoptera spp.",
+"mc": 12,
+"hg": 880,
+"h": 1290
+},
+{
+"n": "Mora",
+"k": "i",
+"l": "Mora spp.",
+"mc": 12,
+"hg": 1450,
+"h": 2300
+},
+{
+"n": "Tropical American oak",
+"k": "i",
+"l": "Quercus spp.",
+"mc": 12,
+"hg": null,
+"h": 2500
+},
+{
+"n": "Obeche",
+"k": "i",
+"l": "Triplochiton scleroxylon",
+"mc": 12,
+"hg": 420,
+"h": 430
+},
+{
+"n": "Okoume",
+"k": "i",
+"l": "Aucoumea klaineana",
+"mc": 12,
+"hg": null,
+"h": 380
+},
+{
+"n": "Opepe",
+"k": "i",
+"l": "Nauclea diderrichii",
+"mc": 12,
+"hg": 1520,
+"h": 1630
+},
+{
+"n": "Ovangkol",
+"k": "i",
+"l": "Guibourtia ehie",
+"mc": 12,
+"hg": null,
+"h": null
+},
+{
+"n": "Para-angelim",
+"k": "i",
+"l": "Hymenolobium excelsum",
+"mc": 12,
+"hg": 1720,
+"h": 1720
+},
+{
+"n": "Parana-pine",
+"k": "i",
+"l": "Araucaria angustifolia",
+"mc": 12,
+"hg": 560,
+"h": 780
+},
+{
+"n": "Pau marfim",
+"k": "i",
+"l": "Balfourodendron riedelianum",
+"mc": 15,
+"hg": null,
+"h": null
+},
+{
+"n": "Peroba de campos",
+"k": "i",
+"l": "Paratecoma peroba",
+"mc": 12,
+"hg": null,
+"h": 1600
+},
+{
+"n": "Peroba rosa",
+"k": "i",
+"l": "Aspidosperma spp., peroba group",
+"mc": 12,
+"hg": 1580,
+"h": 1730
+},
+{
+"n": "Pilon",
+"k": "i",
+"l": "Hyeronima spp.",
+"mc": 12,
+"hg": 1220,
+"h": 1700
+},
+{
+"n": "Caribbean pine",
+"k": "i",
+"l": "Pinus caribaea",
+"mc": 12,
+"hg": 980,
+"h": 1240
+},
+{
+"n": "Ocote pine",
+"k": "i",
+"l": "Pinus oocarpa",
+"mc": 12,
+"hg": 580,
+"h": 910
+},
+{
+"n": "Radiata pine",
+"k": "i",
+"l": "Pinus radiata",
+"mc": 12,
+"hg": 480,
+"h": 750
+},
+{
+"n": "Piquia",
+"k": "i",
+"l": "Caryocar spp.",
+"mc": 12,
+"hg": 1720,
+"h": 1720
+},
+{
+"n": "Primavera",
+"k": "i",
+"l": "Tabebuia donnell-smithii",
+"mc": 12,
+"hg": 700,
+"h": 660
+},
+{
+"n": "Purpleheart",
+"k": "i",
+"l": "Peltogyne spp.",
+"mc": 12,
+"hg": 1810,
+"h": 1860
+},
+{
+"n": "Ramin",
+"k": "i",
+"l": "Gonystylus bancanus",
+"mc": 12,
+"hg": 640,
+"h": 1300
+},
+{
+"n": "Robe",
+"k": "i",
+"l": "Tabebuia spp., roble group",
+"mc": 12,
+"hg": 910,
+"h": 960
+},
+{
+"n": "Brazilian rosewood",
+"k": "i",
+"l": "Dalbergia nigra",
+"mc": 12,
+"hg": 2440,
+"h": 2720
+},
+{
+"n": "Indian rosewood",
+"k": "i",
+"l": "Dalbergia latifolia",
+"mc": 12,
+"hg": 1560,
+"h": 3170
+},
+{
+"n": "Sande",
+"k": "i",
+"l": "Brosimum spp., utile group",
+"mc": 12,
+"hg": 600,
+"h": 900
+},
+{
+"n": "Santa Maria",
+"k": "i",
+"l": "Calophyllum brasiliense",
+"mc": 12,
+"hg": 890,
+"h": 1150
+},
+{
+"n": "Sapele",
+"k": "i",
+"l": "Entandrophragma cylindricum",
+"mc": 12,
+"hg": 1020,
+"h": 1510
+},
+{
+"n": "Sepetir",
+"k": "i",
+"l": "Pseudosindora palustris",
+"mc": 12,
+"hg": 950,
+"h": 1410
+},
+{
+"n": "Shorea (bullau group)",
+"k": "i",
+"l": "Shorea spp., bullau group",
+"mc": 12,
+"hg": 1350,
+"h": 1780
+},
+{
+"n": "Dark red meranti",
+"k": "i",
+"l": "Shorea spp.",
+"mc": 12,
+"hg": 700,
+"h": 780
+},
+{
+"n": "Light red meranti",
+"k": "i",
+"l": "Shorea spp.",
+"mc": 12,
+"hg": 440,
+"h": 460
+},
+{
+"n": "White meranti",
+"k": "i",
+"l": "Shorea spp.",
+"mc": 15,
+"hg": 1000,
+"h": 1140
+},
+{
+"n": "Yellow meranti",
+"k": "i",
+"l": "Shorea spp.",
+"mc": 12,
+"hg": 750,
+"h": 770
+},
+{
+"n": "Spanish-cedar",
+"k": "i",
+"l": "Cedrela spp.",
+"mc": 12,
+"hg": 550,
+"h": 600
+},
+{
+"n": "Sucupira",
+"k": "i",
+"l": "Bowdichia spp.",
+"mc": 15,
+"hg": null,
+"h": null
+},
+{
+"n": "Sucupira",
+"k": "i",
+"l": "Diplotropis purpurea",
+"mc": 12,
+"hg": 1980,
+"h": 2140
+},
+{
+"n": "Teak",
+"k": "i",
+"l": "Tectona grandis",
+"mc": 12,
+"hg": 930,
+"h": 1000
+},
+{
+"n": "Tornillo",
+"k": "i",
+"l": "Cedrelinga cateniformis",
+"mc": 12,
+"hg": 870,
+"h": null
+},
+{
+"n": "Wallaba",
+"k": "i",
+"l": "Eperua spp.",
+"mc": 12,
+"hg": 1540,
+"h": 2040
+}
+]
+}
