@@ -32,7 +32,7 @@ if __name__ == '__main__':
     day = dt.date.fromisoformat(sys.argv[1]); out = []; os.makedirs(f'{R}/img/pins', exist_ok=True)
     for i, (s, board, kw) in enumerate(P):
         p = plan(s); draw(s, p, f'{R}/img/pins/{s}.jpg'); f = p['facts']; name = html.unescape(p['h1'])
-        title = f'Free {name} Plans with Cut List'; desc = f"{p['lede']} Free plan with a cut list, shopping list, cutting plan and steps. Finished size {html.unescape(f['Finished size'])}. {f['Skill level']}, {f['Build time']}."
+        title = f'{name}: free plans with cut list'; desc = f"{p['lede']} Free plan with a cut list, shopping list, cutting plan and steps. Finished size {html.unescape(f['Finished size'])}. {f['Skill level']}, {f['Build time']}."
         assert len(title) <= 100 and len(desc) <= 500, s
         out.append([title, f'{DOM}img/pins/{s}.jpg', board, '', desc, f'{DOM}plans/{s}/', f'{day + dt.timedelta(days=i)}T01:00:00', kw + ', woodworking plans'])
     with open(sys.argv[2], 'w', newline='', encoding='utf-8') as o:
